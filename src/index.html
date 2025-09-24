@@ -4,10 +4,300 @@
         <meta charset="utf-8" />
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MP1</title>
+        <title>Jingyu Dai</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     </head>
     <body>
-        <h1>Hello World! Welcome to MP1!</h1>
-        <img src="assets/image.jpg">
+        <!-- Sticky Navigation Bar -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">Jingyu Kelly Dai</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <div class="profile-image"></div>
+                </div>
+                <h1 class="hero-title">Jingyu Kelly Dai</h1>
+                <p class="hero-subtitle">Full Stack Developer & Snowboarder & Gamer & Lego Collector & Cat Lover</p>
+                <div class="hero-cta">
+                    <button class="btn-primary" onclick="openModal('contact-modal')">Get In Touch</button>
+                    <a href="#portfolio" class="btn-secondary">View My Work</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/jingyu-dai-491401201/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/KellyKailid" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/kaili_d511/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I'm a student and I am passionate about technology, learning new skills, and applying them to real-world.</p>
+                        <p>Outside of academics, I pursue hobbies such as snowboarding, gaming, traveling, and constructing intricate Lego models, which foster both creativity and problem-solving skills.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">4+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-video">
+                        <video controls poster="assets/whale.JPG" preload="none">
+                            <source src="assets/video.MOV" type="video/quicktime">
+                            <source src="assets/video.MOV" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="video-caption">My Video</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Multi-column Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code"></i> Frontend</h3>
+                        <ul>
+                            <li>HTML & CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <ul>
+                            <li>Python</li>
+                            <li>JAVA</li>
+                            <li>C/C++</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-database"></i> Database</h3>
+                        <ul>
+                            <li>MongoDB</li>
+                            <li>PostgreSQL</li>
+                            <li>Database Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                        <ul>
+                            <li>Git & GitHub</li>
+                            <li>Docker</li>
+                            <li>GCP & Cloud Services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section with Background Image -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Master Student</h3>
+                            <h4>University of Illinois at Urbana-Champaign - Master of Computer Science.</h4>
+                            <p>Courses: Artificial Intelligence, Data Mining, Compilers, Computer Vision.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020 - 2024</div>
+                        <div class="timeline-content">
+                            <h3>Undergraduate Student</h3>
+                            <h4>University of Illinois at Urbana-Champaign - Bachelor of Science in Information Sciences.</h4>
+                            <p>Courses: Data Structure, Algorithm, Database, Computer Network, Computer Architecture</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Carousel Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2 class="section-title">My Portfolio</h2>
+                <div class="carousel-container">
+                    <div class="carousel" id="portfolio-carousel">
+                        <div class="carousel-slide active">
+                            <div class="project-card">
+                                <img src="assets/pic1.png" alt="Yelp Review Rating Prediction">
+                                <div class="project-info">
+                                    <h3>Yelp Review Rating Prediction</h3>
+                                    <p>A machine learning project predicting Yelp review star ratings using text features.</p>
+                                    <div class="project-tech">
+                                        <span>Python</span>
+                                        <span>Logistic Regression</span>
+                                        <span>Random Forest</span>
+                                        <span>XGBoost</span>
+                                        <span>CNN</span>
+                                        <span>BERT</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="project-card">
+                                <img src="assets/pic2.JPG" alt="GraphRAG / Knowledge Graph-augmented RAG">
+                                <div class="project-info">
+                                    <h3>GraphRAG / Knowledge Graph-augmented RAG</h3>
+                                    <p>An exploration of retrieval-augmented generation enhanced by knowledge graphs for more structured reasoning.</p>
+                                    <div class="project-tech">
+                                        <span>GraphRAG</span>
+                                        <span>SQLWiki dataset</span>
+                                        <span>LLM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="project-card">
+                                <img src="assets/pic3.png" alt="Image Alignment & Colorization">
+                                <div class="project-info">
+                                    <h3>Image Alignment & Colorization</h3>
+                                    <p>Reconstructed historical photographs by aligning RGB channels and enhancing image clarity.</p>
+                                    <div class="project-tech">
+                                        <span>Python</span>
+                                        <span>Numpy</span>
+                                        <span>OpenCV</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="project-card">
+                                <img src="assets/cat.png" alt="Cat Feeding">
+                                <div class="project-info">
+                                    <h3>Cat Feeding</h3>
+                                    <p>A simple daily routine ensuring the cat is fed consistently and stays healthy.</p>
+                                    <div class="project-tech">
+                                        <span>Time Management</span>
+                                        <span>Patience</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="project-card">
+                                <img src="assets/lego.png" alt="Lego Building">
+                                <div class="project-info">
+                                    <h3>Lego Building</h3>
+                                    <p>A creative hobby focused on constructing models ranging from simple designs to complex structures using Lego bricks.</p>
+                                    <div class="project-tech">
+                                        <span>Problem-solving</span>
+                                        <span>Patience and attention to detail</span>
+                                        <span>Creativity and design thinking</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev" onclick="prevSlide()">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next" onclick="nextSlide()">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>jingyud2@illinois.edu</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+1 (217) 979-4904</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Sunnyvale, CA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-text">
+                        <p>&copy; 2025 Jingyu Kelly Dai. All rights reserved.</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/jingyu-dai-491401201/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/KellyKailid" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/kaili_d511/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Modal -->
+        <div id="contact-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('contact-modal')">&times;</span>
+                <h2>Contact Me</h2>
+                <p>Ready to start a project or just want to chat? I'd love to hear from you!</p>
+                <div class="modal-contact-info">
+                    <div class="modal-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>jingyud2@illinois.edu</span>
+                    </div>
+                    <div class="modal-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (217) 979-4904</span>
+                    </div>
+                    <div class="modal-contact-item">
+                        <i class="fas fa-linkedin"></i>
+                        <span>https://www.linkedin.com/in/jingyu-dai-491401201/</span>
+                    </div>
+                </div>
+                <button class="btn-primary" onclick="closeModal('contact-modal')">Close</button>
+            </div>
+        </div>
     </body>
 </html>
